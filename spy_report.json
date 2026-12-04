@@ -1,8 +1,8 @@
 {
     "ticker": "SPY",
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "time": "17:50",
-    "price": 738.06,
-    "moving_avg_30d": 736.66,
-    "status": "bullish"
+    "price": 728.78,
+    "moving_avg_30d": 735.55,
+    "status": "bearish"
 }
